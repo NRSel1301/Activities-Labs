@@ -167,7 +167,9 @@ I don't need to use a command as the output in the Question 5 suffices to answer
 - `rwx` as the 1st 3 characters that refers that the _**"User"**_ group has `read` (r), `write` (w) & `execute` (x) permissions to the file.
 - `rwx` as the 2nd 3 characters that refers that the _**"Group"**_ group has `read` (r), `write` (w) & `execute` (x) permissions to the file.
 - `r-x` as the 3rd 3 characters that that the _**Others**_ group has `read` (r) & `execute` (x) permissions to the file. Notice how it doesn't have `write` permission, thus it is replaced by a hypen `-`.
-
+```
+Answer: 8V2L
+```
 ---
 
 This concludes the Ninja Skills room.
