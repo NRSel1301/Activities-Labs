@@ -1,2 +1,3 @@
 # Activities-Labs
-Dumping all of my CyberSec activities &amp; laboratories activities for portfolio and studying purpose.
+THM-labs for TryHackMe rooms
+Coursera-port for Coursera activities & Portfolio
