@@ -208,7 +208,7 @@ Answer: 76.32.97.132
 The root folder where web content for the default website is typically located at `C:\inetpub\wwwroot`.
 
 <div align='center'>
-	<img width="1125" height="292" alt="image" src="https://github.com/user-attachments/assets/3ffd6e41-d6ca-44a3-8c6e-2c6062d91499" />\
+	<img width="1125" height="292" alt="image" src="https://github.com/user-attachments/assets/3ffd6e41-d6ca-44a3-8c6e-2c6062d91499" />
 </div>
 
 ```
