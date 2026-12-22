@@ -1,4 +1,4 @@
-# <div align="center">[THM-Labs](https://tryhackme.com/room/investigatingwindows) </div>
+# <div align="center">[Investigating Windows](https://tryhackme.com/room/investigatingwindows) </div>
 <div align="center">A windows machine has been hacked, its your job to go investigate this windows machine and find clues to what the hacker might have done.</div>
 
 # Introduction
@@ -241,3 +241,6 @@ Answer: google.com
 ```
 ---
 This concludes the Investigating Windows room.
+
+<img width="1123" height="275" alt="image" src="https://github.com/user-attachments/assets/a8def78d-4ddb-40cb-bb88-b206246defd4" />
+
