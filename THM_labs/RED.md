@@ -1,4 +1,4 @@
-<img width="527" height="45" alt="image" src="https://github.com/user-attachments/assets/f3bc1014-d763-45ca-a677-9d70452e8813" /># Red
+# Red
 A classic battle for the ages.
 
 The match has started, and Red has taken the lead on you.
