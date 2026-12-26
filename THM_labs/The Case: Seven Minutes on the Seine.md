@@ -8,7 +8,7 @@ Short room but kind of cool. As per the description, investigate using only open
 Something audacious unfolded beneath the glass pyramid.
 <br>In the early hours, a crew in hi-vis vests breached the Galerie d'Apollon inside the Louvre. Security feeds went dark, and seven minutes later, the team disappeared toward the river.
 <br>You are the first analyst on call. Your mission is to reconstruct the details of the heist using open-source intelligence and online reports. The museum is under pressure, international alerts are spreading, and the press is already digging for answers.
-<br>Gather and verify information from public sources: museum pages, heritage archives, news coverage, social media, and open databases.
+<p>Gather and verify information from public sources: museum pages, heritage archives, news coverage, social media, and open databases.
 
 1. What is the value of the flag?
 Upon opening, I'm greeted with 5 questions:
@@ -19,10 +19,13 @@ Upon opening, I'm greeted with 5 questions:
 - Bridge to Nowhere
 <img width="1869" height="908" alt="image" src="https://github.com/user-attachments/assets/5dd4bea1-df2c-49c6-a559-cf81c17133f7" />
 
-To be honest, I can just search the answers since it says in the description but I decided to do some digging in the view-source for a bit.
-</p> I found several `/api/...` in the code, so I figured to try and access it. The only one that worked though is: `/api/sucess-message`
+To be honest, I can just search the answers since it says in the description that we are to investigate using only open sources but I didn't read it at first and decided to do some digging in the view-source for a bit.
+
+</p>I found several `/api/...` in the code, so I figured to try and access it. The only one that worked though is: `/api/sucess-message`
+
 <img width="1868" height="1021" alt="image" src="https://github.com/user-attachments/assets/6a1adaa2-2f36-4188-b448-f3ad0056e4ef" />
-And, it really displays the message
+
+And, it really displays the message AND the flag we need.
 <img width="1301" height="163" alt="image" src="https://github.com/user-attachments/assets/233fe54c-a9b4-4e54-82e2-f8d00f2a257e" />
 
 ...
@@ -45,7 +48,7 @@ A recent news report referencing an earlier audit of the museum’s surveillance
 
 You may refer to online sources to identify the correct credential pair for this lab environment and review the footage from the day of the incident.
 
-Clicking the link will lead us to the log in page. 
+Clicking the link will lead us to the log in page of the Security Monitoring Page.
 <img width="1862" height="952" alt="image" src="https://github.com/user-attachments/assets/b74d40fa-0b72-492e-b18d-8e5e39d56941" />
 
 Well, since the room encourages us to do some research. I searched "Louvre Museum Security Monitoring System credentials" and found some interesting results.
@@ -59,7 +62,7 @@ I tried all capital at first just like in Reddit, but let's try it again but in 
 And I'm in. But there's no flag as I thought it would.
 <img width="1869" height="948" alt="image" src="https://github.com/user-attachments/assets/7701f5e0-f188-4a9a-8f9d-b3214dbe9554" />
 
-Looking closely, there's a date that I can load. Let's try the date "October 19, 2025"
+Looking closely, there's a date that I can load. Let's try the date "October 19, 2025"; the start of the heist.
 <img width="1846" height="937" alt="image" src="https://github.com/user-attachments/assets/841a2436-2a0b-49fb-90a3-917d74a95874" />
 
 And there's our flag.
